@@ -1,0 +1,320 @@
+<!DOCTYPE html><html class="dark" lang="es" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&amp;family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        try {
+            tailwind.config = {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        "colors": {
+                            "on-primary-container": "#fff4f3",
+                            "tertiary": "#ffb597",
+                            "on-primary": "#680007",
+                            "surface": "#230c0d",
+                            "secondary-fixed-dim": "#cdc6b8",
+                            "primary": "#ffb3ac",
+                            "on-primary-fixed": "#410003",
+                            "tertiary-fixed": "#ffdbcd",
+                            "error": "#ffb4ab",
+                            "on-tertiary-fixed": "#360f00",
+                            "error-container": "#93000a",
+                            "primary-container": "#d62e2e",
+                            "on-surface": "#ffdad8",
+                            "tertiary-container": "#a65e3f",
+                            "surface-bright": "#4f3131",
+                            "on-error-container": "#ffdad6",
+                            "surface-container": "#321818",
+                            "on-secondary-fixed-variant": "#4b463c",
+                            "surface-variant": "#4a2d2d",
+                            "on-tertiary": "#552006",
+                            "surface-tint": "#ffb3ac",
+                            "inverse-surface": "#ffdad8",
+                            "secondary-container": "#4d493e",
+                            "surface-dim": "#230c0d",
+                            "primary-fixed-dim": "#ffb3ac",
+                            "on-primary-fixed-variant": "#93000f",
+                            "inverse-primary": "#bb171e",
+                            "secondary-fixed": "#e9e2d3",
+                            "surface-container-high": "#3e2322",
+                            "inverse-on-surface": "#452928",
+                            "surface-container-low": "#2d1414",
+                            "on-tertiary-fixed-variant": "#72351a",
+                            "on-surface-variant": "#e4beb9",
+                            "on-error": "#690005",
+                            "surface-container-lowest": "#1d0808",
+                            "on-background": "#ffdad8",
+                            "outline": "#ab8985",
+                            "tertiary-fixed-dim": "#ffb597",
+                            "on-tertiary-container": "#fff4f1",
+                            "primary-fixed": "#ffdad6",
+                            "on-secondary-fixed": "#1e1b13",
+                            "background": "#230c0d",
+                            "on-secondary": "#343026",
+                            "surface-container-highest": "#4a2d2d",
+                            "secondary": "#cdc6b8",
+                            "outline-variant": "#5b403d",
+                            "on-secondary-container": "#beb8aa"
+                        },
+                        "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                        },
+                        "spacing": {
+                            "margin-mobile": "16px",
+                            "unit": "8px",
+                            "margin-desktop": "40px",
+                            "container-max": "1200px",
+                            "gutter": "24px"
+                        },
+                        "fontFamily": {
+                            "headline-sm": ["Libre Caslon Text"],
+                            "label-md": ["Be Vietnam Pro"],
+                            "body-lg": ["Be Vietnam Pro"],
+                            "headline-md": ["Libre Caslon Text"],
+                            "body-md": ["Be Vietnam Pro"],
+                            "display-lg-mobile": ["Libre Caslon Text"],
+                            "display-lg": ["Libre Caslon Text"]
+                        },
+                        "fontSize": {
+                            "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                            "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                            "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                            "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                            "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                            "display-lg-mobile": ["36px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                            "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                        }
+                    }
+                }
+            }
+        } catch (_e) {}
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md relative overflow-x-hidden">
+<!-- Top Nav -->
+<nav class="fixed top-0 w-full z-50 bg-background/90 backdrop-blur-md border-b border-surface-variant transition-all duration-300">
+<div class="flex justify-between items-center px-gutter py-4 w-full max-w-container-max mx-auto">
+<a class="block" href="#">
+<img alt="Concha Su Mare Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaAshMDNe0aVpnC1ZFdtjP_Agi4ntUfe1a9YSoyVAp2kt3BlkuxLSxki0A_MyMNs7GL7FViZyV89iY6JZLo1yQT2blwR2vd8lmaQuvBwgW5d7dVPVPNS9_x9WPJ2reXPNf9tPqKf6eRcpYSYRvDdO8NYMm7aUsb0Zo3URQtFXdleuuc9MEswoW13NVlS61goPnJ1oOtvj-mT3iwNFkfcZ72x-m3Gw_r9KRVXT-ltUM45AicgOtSog-j1eabOAxIdnQGw">
+</a>
+<div class="hidden md:flex space-x-8">
+<a class="text-on-surface-variant font-label-md hover:text-primary transition-colors duration-300" href="#menu">Menú</a>
+<a class="text-on-surface-variant font-label-md hover:text-primary transition-colors duration-300" href="#about">Nosotros</a>
+<a class="text-on-surface-variant font-label-md hover:text-primary transition-colors duration-300" href="#reservations">Reservas</a>
+<a class="text-on-surface-variant font-label-md hover:text-primary transition-colors duration-300" href="#gallery">Galería</a>
+</div>
+<a class="bg-primary-container text-on-primary-container font-label-md px-6 py-2 rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300 hidden md:block" href="#reservations">
+                Reservar Mesa
+            </a>
+</div>
+</nav>
+<!-- 1. HERO SECTION -->
+<header class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="bg-cover bg-center w-full h-full opacity-60" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuACsMx63WR9gcoIkSG9s2t_zNLmThQKOu0IBGC1ZCWo-DhNymXT8kUAP12VFEK4dCgH3XVMp6gVfWkfZ-zTiUOdl5BYC-lBVN2eE2XQWKVGM82RVQmcuHgZOR1L79S69kkauvlBupzXuCDDsnD_hjEek1T3DU2LujynajTy43eQzldfcdj8xlf-cBsGoQx22bZAHLkpaSD6yomcSStZfKRV7WOL75jj8xuGxQglP3RkCeCBHnePh2Wr&quot;);"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+</div>
+<div class="container mx-auto px-gutter relative z-10 grid md:grid-cols-2 gap-12 items-center w-full max-w-container-max">
+<div class="space-y-8">
+<img alt="Concha Su Mare Logo" class="w-48 md:w-64" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtSxj6oSjw5PY92E8jZ1ZcSNAqsfQ6zG2p34zGJDSwGryRKVE4rkRhMhXjvqQqm3_bc7KOU6myyQaiKNoLI9WV8vqLq-rKgQjtJoOgzNkoLXg5wZfK31E0K5i0fmN1pCWk-oQlo5JIcqWHGHGP_K9CBqUW6nzX_QWRKVkWklrj9efqTNbUHEwAj2t-q8kkGkmSvQr1mN8TXbs1oLaXlZxNjG3vq_DnQTkIJD4oGuS3b0SQUSNa76M9xQsj9bQRS6yu8Q">
+<h1 class="font-display-lg-mobile md:font-display-lg text-primary leading-tight">
+                    Cocina peruana con alma, fusión con carácter
+                </h1>
+<p class="font-body-lg text-on-surface-variant max-w-lg">
+                    Ceviche fresco, porciones generosas y el ambiente más cálido de Lanús. Una experiencia auténtica que te transporta a Lima.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<a class="inline-flex justify-center items-center px-8 py-4 bg-secondary-fixed text-on-secondary-fixed font-label-md rounded-lg hover:bg-secondary transition-colors relative overflow-hidden soft-shadow" href="#reservations">
+<span class="relative z-10">Reservar mesa</span>
+</a>
+<a class="inline-flex justify-center items-center px-8 py-4 bg-tertiary-container text-on-tertiary-container font-label-md rounded-lg hover:bg-tertiary hover:text-on-tertiary transition-colors relative overflow-hidden soft-shadow border border-outline/30" href="https://wa.me/549111528485214" target="_blank">
+<span class="material-symbols-outlined mr-2">chat</span>
+<span class="relative z-10">Pedir por WhatsApp</span>
+</a>
+</div>
+</div>
+</div>
+</header>
+<!-- 2. SOCIAL PROOF -->
+<section class="py-12 bg-surface-container border-y border-outline-variant relative">
+<div class="container mx-auto px-gutter max-w-container-max flex flex-col items-center text-center space-y-6 relative z-10">
+<div class="inline-flex items-center gap-2 bg-surface-highest px-4 py-2 rounded-full border border-outline/50">
+<span class="text-tertiary font-bold">4.6</span>
+<span class="material-symbols-outlined text-tertiary text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="font-label-md text-on-surface-variant ml-2">en Google — más de 2.900 reseñas</span>
+</div>
+<blockquote class="font-headline-sm text-primary max-w-2xl mx-auto italic">
+                "El mejor ceviche de zona sur, se siente como estar en Perú pero en el corazón de Lanús."
+            </blockquote>
+</div>
+</section>
+<!-- 3. OUR STORY -->
+<section class="py-24 relative" id="about">
+<div class="container mx-auto px-gutter max-w-container-max">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="relative rounded-2xl overflow-hidden soft-shadow aspect-[4/5]">
+<div class="bg-cover bg-center w-full h-full" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuArhy_iu387nxk4Fh9UVpHQbMiBB34CRb1YL-NZsgMx1IrF2S8I2k5xlqe35IGae9qAI2N0FAOEPaSIfmir9Khld8OAKW-uvf-j9281OXtwGuel56khDKHb9868Fll6iseSTpSLvjLAdJsBbX_DIIVB6rNGqsFahkVvWc4W4rOzHoC1kPt1bHhkYC2M9GESFzjQ3qTQkAuiiQvNR3NX638unaC1t_PgVKn7plx-KzWf-ToLPAFBtHdO&quot;);"></div>
+</div>
+<div class="space-y-6">
+<h2 class="font-headline-md text-primary">Nuestra Historia</h2>
+<p class="font-body-lg text-on-surface-variant">
+                        Nacidos en el corazón de Lanús, Concha Su Mare es el resultado de la pasión por la auténtica cocina peruana combinada con el espíritu acogedor de un bodegón de barrio. 
+                    </p>
+<p class="font-body-lg text-on-surface-variant">
+                        Creemos en los ingredientes frescos, los sabores intensos y las porciones generosas. Cada plato es una celebración de nuestra herencia, diseñado para compartir con amigos y familia en un ambiente donde siempre serás bienvenido.
+                    </p>
+</div>
+</div>
+</div>
+</section><section class="py-24 bg-surface relative" id="art">
+<div class="container mx-auto px-gutter max-w-container-max">
+<div class="grid gap-16 items-center">
+<div class="space-y-6 order-2 text-center w-full">
+<h2 class="md:text-display-lg text-display-lg-mobile text-primary mb-6">Nuestros Murales</h2>
+<p class="font-body-lg text-on-surface-variant mx-auto">
+                        Nuestro mural es más que una decoración; es el alma de Concha Su Mare. Cada trazo refleja nuestra identidad peruana, fusionando motivos tradicionales con el espíritu vibrante de Lanús.
+                    </p>
+<p class="font-body-lg text-on-surface-variant mx-auto">
+                        Esta obra artesanal celebra la conexión entre el mar y la tierra, invitándote a sumergirte en una experiencia que va más allá de lo gastronómico.
+                    </p><div class="pt-4 flex justify-center"><a href="https://drive.google.com/file/d/1U_KeBOs4SbtKDlKlFl2HSQogYQNq7vST/view?usp=sharing" target="_blank" class="inline-flex justify-center items-center px-8 py-4 bg-primary-container text-on-primary-container font-label-md rounded-lg hover:bg-primary transition-colors soft-shadow"><span class="material-symbols-outlined mr-2">gallery_thumbnail</span><span class="relative z-10">Ver Galería Completa</span></a></div>
+</div>
+
+</div>
+</div>
+</section>
+<!-- 4. FEATURED MENU -->
+<section class="py-24 bg-surface-container-low relative" id="menu">
+<div class="container mx-auto px-gutter max-w-container-max relative z-10">
+<div class="text-center mb-16 space-y-4">
+<h2 class="font-headline-md text-primary">Nuestros Clásicos</h2>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto">Sabores que cuentan historias. Los favoritos de la casa.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+<!-- Dish 1 -->
+<div class="bg-surface rounded-xl overflow-hidden border border-outline-variant soft-shadow group hover:-translate-y-1 transition-transform duration-300">
+<div class="h-48 relative">
+<div class="bg-cover bg-center w-full h-full group-hover:scale-105 transition-transform duration-500" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuBk2IXIwDJOrhZMnD1fKctMiSn043_auEFMKMBunnuhKkhvdAK0HcMfSz_TRGA6NlnbSFDwYF2i-etCmVwESfHcorJm__Ybt9WpTcPgse-ZMwpBhgYqasvXJmfaZKibvKaPmA9WO_mcgxpoPSZBuhCDNd0HG03-_QnpBxUMoRHD46sB_IiOhJT2aNychiuDKWGwMsnroglwh0agUiS8L5OfN2CFb8K6WcymVPYxVk-fccPLcu0okZ4h&quot;);"></div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-on-surface mb-2">Ceviche Pituco</h3>
+<p class="font-body-md text-on-surface-variant line-clamp-2">Pesca del día, leche de tigre clásica, batata glaseada y maíz chulpi.</p>
+</div>
+</div>
+<!-- Dish 2 -->
+<div class="bg-surface rounded-xl overflow-hidden border border-outline-variant soft-shadow group hover:-translate-y-1 transition-transform duration-300">
+<div class="h-48 relative">
+<div class="bg-cover bg-center w-full h-full group-hover:scale-105 transition-transform duration-500" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCK6ygP653aV_XU0NqgGrcg_8VSuReNrSs-2xoflLMLRglvIl4AmVC3kGkIr6J03ZhDwv2idAUXObSK_PSKdLrOkZ2Zo2zEWx22i2MktXFykpAuXUesg_kvnMaxKKp45kwrTXQPe6yVFSoTEU42PJhgvStRvMm_I_W8OR03CGP2Dob8CzMd4KA3PWBICPGMrcoWVTODKWyOo2F1eGJghAlhCUQ6ARm6VD7EM7MFRWf7SZ-t04addPXC&quot;);"></div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-on-surface mb-2">Ceviche Carretillero</h3>
+<p class="font-body-md text-on-surface-variant line-clamp-2">El clásico ceviche acompañado de chicharrón de calamar crujiente.</p>
+</div>
+</div>
+<!-- Dish 3 -->
+<div class="bg-surface rounded-xl overflow-hidden border border-outline-variant soft-shadow group hover:-translate-y-1 transition-transform duration-300">
+<div class="h-48 relative">
+<div class="bg-cover bg-center w-full h-full group-hover:scale-105 transition-transform duration-500" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAs6YBDCI-VPGzgnXTq09aAqHUGKBcQfi_Q29z4LsNK4LXJ-bsCeqqnY9ihtnFyAXafgpFWPc4tZqeCGCgbi3GWixHEyXXkVZc0SUgd4p0cbMckjtxyJFceDclvUG2G74o3fjCnh2_AKwsUxLpZ2PVALp8vGMZh8Vr7p20Jd05Nw89qkWN_WsJVfW3PujVyJtVNZL_vnjOnFfFmt2h19EYIWcd5EKqWbZ8SBd81reXBx2UAlRfUZGUT&quot;);"></div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-on-surface mb-2">Watan de Salmón</h3>
+<p class="font-body-md text-on-surface-variant line-clamp-2">Masas crujientes rellenas de salmón fresco, con salsa agridulce.</p>
+</div>
+</div>
+<!-- Dish 4 -->
+<div class="bg-surface rounded-xl overflow-hidden border border-outline-variant soft-shadow group hover:-translate-y-1 transition-transform duration-300">
+<div class="h-48 relative">
+<div class="bg-cover bg-center w-full h-full group-hover:scale-105 transition-transform duration-500" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAtqiILFvV3SG4UJmPnhDGsKYXyQLR8Hm1l6tzgyzR50-WkxIPA6vt6C9ZJV1B7wT-wW-2mnKZW7QYyRC4UTA0Lt4PNOrsW_IQZ7KThaoePeoLL0NejHYPhfFQ5io94jC8mvykmLQREQO3-2zTE99g6oe3KPPBYOWOsciDSOiu2VoQmCALxTjAydRyGQPLLU5Z5HdwKB3W3aPUdO-_LXYBtElD0oE63sxPAgkJeoSBhSpqMdy7ZGuXO&quot;);"></div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-on-surface mb-2">Meloso de Mariscos</h3>
+<p class="font-body-md text-on-surface-variant line-clamp-2">Arroz cremoso con mixtura de mariscos al ají amarillo y vino blanco.</p>
+</div>
+</div>
+</div>
+<div class="text-center mt-12">
+<a class="inline-flex items-center text-primary font-label-md border-b-2 border-primary pb-1 hover:text-tertiary hover:border-tertiary transition-colors" href="https://drive.google.com/file/d/1zXFeoQl8Par9cwluOrh_dQ7B7qDVKsKx/view?usp=sharing" target="_blank">
+                    Ver carta completa <span class="material-symbols-outlined ml-2 text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- 6. RESERVATIONS -->
+<section class="py-24 relative bg-surface-container" id="reservations">
+<div class="container mx-auto px-gutter max-w-container-max relative z-10">
+<div class="grid md:grid-cols-2 gap-16">
+<!-- Form -->
+<div class="bg-secondary-fixed text-on-secondary-fixed p-8 rounded-2xl soft-shadow">
+<h2 class="font-headline-md mb-6">Reservá tu mesa</h2>
+<form class="space-y-4" id="reservationForm">
+<div>
+<label class="block font-label-md mb-1">Nombre</label>
+<input id="resNombre" class="w-full bg-surface-bright/20 border-outline-variant rounded-lg p-3 text-on-secondary-fixed focus:ring-primary focus:border-primary" placeholder="Tu nombre" type="text" required>
+</div>
+<div>
+<label class="block font-label-md mb-1">Teléfono</label>
+<input id="resTelefono" class="w-full bg-surface-bright/20 border-outline-variant rounded-lg p-3 text-on-secondary-fixed focus:ring-primary focus:border-primary" placeholder="Tu teléfono" type="tel" required>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block font-label-md mb-1">Fecha</label>
+<input id="resFecha" class="w-full bg-surface-bright/20 border-outline-variant rounded-lg p-3 text-on-secondary-fixed focus:ring-primary focus:border-primary" type="date" required>
+</div>
+<div>
+<label class="block font-label-md mb-1">Hora</label>
+<select id="resHora" class="w-full bg-surface-bright/20 border-outline-variant rounded-lg p-3 text-on-secondary-fixed focus:ring-primary focus:border-primary">
+<option>20:00</option>
+<option>21:00</option>
+<option>22:00</option>
+</select>
+</div>
+</div>
+<button onclick="sendReservation()" class="w-full bg-primary-container text-on-primary-container font-label-md py-4 rounded-lg mt-4 hover:bg-primary transition-colors" type="button">
+                            Confirmar Reserva
+                        </button>
+</form>
+</div>
+<!-- Hours -->
+<div class="space-y-8 flex flex-col justify-center">
+<div>
+<h3 class="font-headline-sm text-primary mb-4">Horarios</h3>
+<ul class="space-y-2 font-body-md text-on-surface-variant">
+<li class=""><span class="font-bold text-on-surface">Mar-Jue:</span> 18:00 - 23:00h</li>
+<li class=""><span class="font-bold text-on-surface">Vie:</span> 18:00 - 00:00h</li>
+<li class=""><span class="font-bold text-on-surface">Sáb:</span> 12:00 - 15:30h / 20:00 - 00:00h</li>
+<li class=""><span class="font-bold text-on-surface">Dom:</span> 12:00 - 15:30h / 21:00 - 23:00h</li>
+<li class="text-error pt-2">Lunes Cerrado</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. FLOATING WHATSAPP -->
+<a aria-label="Hablar por WhatsApp" class="fixed bottom-6 right-6 bg-[#25D366] text-white p-4 rounded-full shadow-lg z-50 hover:scale-110 transition-transform flex items-center justify-center" href="https://wa.me/549111528485214" target="_blank">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: &quot;FILL&quot; 1;">chat</span>
+</a>
+<!-- 9. FOOTER -->
+<footer class="bg-surface-container-lowest w-full py-12 border-t border-outline-variant relative"><div class="flex flex-col md:flex-row justify-between items-center px-gutter w-full max-w-container-max mx-auto gap-8"><div class="flex flex-col items-center md:items-start gap-4"><div class="font-headline-md text-primary">Concha Su Mare</div><div class="flex gap-4"><a href="#" class="text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">brand_awareness</span></a><a href="#" class="text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">public</span></a><a href="https://www.instagram.com/conchasumareresto/?hl=es" target="_blank" class="text-on-surface-variant hover:text-primary transition-colors" aria-label="Instagram"><svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg></a><a href="https://www.facebook.com/conchasumarecomidafusion/" target="_blank" class="text-on-surface-variant hover:text-primary transition-colors" aria-label="Facebook"><svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"></path></svg></a></div></div><div class="flex flex-col items-center gap-4"><a href="https://docs.google.com/forms/d/19KXpP0Pt2M3UpXNdmZPASr5VXfnokwXQwgUd9-zMKqs/viewform?edit_requested=true" target="_blank" class="bg-primary-container text-on-primary-container font-label-md px-6 py-3 rounded-lg hover:bg-primary transition-colors soft-shadow inline-flex items-center"><span class="material-symbols-outlined mr-2">star</span>Califica tu experiencia</a><div class="text-on-surface-variant font-body-md text-center">© 2024 Concha Su Mare. Espíritu de Bodegón Moderno.</div></div><div class="flex flex-col items-center md:items-end gap-4"><div class="flex space-x-6"><a class="text-on-surface-variant font-label-md hover:text-tertiary transition-colors" href="#">Privacidad</a><a class="text-on-surface-variant font-label-md hover:text-tertiary transition-colors" href="#">Términos</a><a class="text-on-surface-variant font-label-md hover:text-tertiary transition-colors" href="#">Alérgenos</a></div></div></div></footer>
+<script>
+function sendReservation() {
+    const nombre = document.getElementById('resNombre').value;
+    const telefono = document.getElementById('resTelefono').value;
+    const fecha = document.getElementById('resFecha').value;
+    const hora = document.getElementById('resHora').value;
+    if(!nombre || !telefono || !fecha) {
+        alert("Por favor completa todos los campos (Nombre, Teléfono, Fecha).");
+        return;
+    }
+    const msg = `Hola, quiero confirmar mi reserva.%0A%0ANombre: ${nombre}%0ATeléfono: ${telefono}%0AFecha: ${fecha}%0AHora: ${hora}`;
+    window.open(`https://wa.me/549111528485214?text=${msg}`, '_blank');
+}
+</script>
+</body></html>
